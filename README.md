@@ -217,7 +217,9 @@ Original sources for widely used workplace scales. Check each scale's terms of u
 
 ## Choosing a journal and avoiding predatory ones
 
-- [Journal Indexes](https://journalindexes.com) - Free search of journals by name, ISSN or topic, showing Scopus, Web of Science, ABDC, DOAJ status and predatory flags in one place. *(by the maintainer of this list)*
+- [Journal Indexes](https://journalindexes.com) - Free search of journals by name, ISSN or topic, showing Scopus, Web of Science, ABDC, DOAJ status and predatory flags in one place. *(by the maintainer of
+- this list)*
+- [JournalCompass](https://journalcompass.com) - Free bilingual search across 43,499 journals with CAS quartile, impact factor, review time and APC, plus an AI journal matcher.
 - [Scopus sources](https://www.scopus.com/sources) - Check whether a journal is currently indexed in Scopus.
 - [Web of Science Master Journal List](https://mjl.clarivate.com) - Check Web of Science coverage.
 - [SCImago Journal & Country Rank](https://www.scimagojr.com) - Free journal quartiles and SJR from Scopus data.
