@@ -1,0 +1,10 @@
+# Link checker settings (https://lychee.cli.rs)
+max_retries = 3
+timeout = 30
+# Several large sites block automated checkers with 403 or rate limits; treat those as reachable.
+accept = ["200..=299", "403", "429"]
+exclude = [
+  "^https://doi\\.org/",        # checked against Crossref by scripts/check_dois.py
+  "^https://www\\.scopus\\.com/", # requires a browser session
+  "^https://github\\.com/vijayphd/awesome-management-research/actions",
+]

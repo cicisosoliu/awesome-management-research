@@ -1,0 +1,21 @@
+name: links
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"   # every Monday
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check web links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml README.md CONTRIBUTING.md
+          fail: true
+      - name: Check DOIs against Crossref
+        run: python3 scripts/check_dois.py
