@@ -7,4 +7,9 @@ exclude = [
   "^https://doi\\.org/",        # checked against Crossref by scripts/check_dois.py
   "^https://www\\.scopus\\.com/", # requires a browser session
   "^https://github\\.com/vijayphd/awesome-management-research/actions",
+  # Reachable from India but refuse connections from GitHub's cloud runners; checked by hand.
+  "^https://(www\\.)?data\\.gov\\.in",
+  "^https://censusindia\\.gov\\.in",
+  "^https://ugccare\\.unipune\\.ac\\.in",
+  "^https://ipip\\.ori\\.org",
 ]
